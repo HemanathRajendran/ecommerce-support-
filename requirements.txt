@@ -1,0 +1,13 @@
+crewai[litellm]
+fastapi
+uvicorn
+streamlit
+requests
+mcp
+openpyxl
+python-dotenv
+langchain-huggingface
+sentence-transformers
+langchain-community
+langchain-text-splitters
+faiss-cpu
